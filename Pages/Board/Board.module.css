@@ -1,0 +1,51 @@
+.boardContainer {
+  padding: 24px;
+}
+
+.columnsWrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 ровные колонки в ряд */
+  gap: 24px;
+}
+
+.column {
+  background-color: #f0f2f5;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 500px;
+}
+
+.columnTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-align: center;
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.taskCard {
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 1px solid #e8e8e8;
+}
+
+.taskCard:hover {
+  transform: translateY(-3px); /* Приподнимаем карточку при наведении */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.taskNumber {
+  color: #1890ff;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
